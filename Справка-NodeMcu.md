@@ -14,3 +14,4 @@ A-MPDU & A-MSDU aggregation & 0.4μs guard interval
 Номинальное напряжение: 3,3 В
 Входное напряжение: 3,7–20 В
 Максимальный потребляемый ток: 220 мА
+http://arduino-project.net/wp-content/uploads/2016/03/NodeMcu-pinout-600x531.jpg
